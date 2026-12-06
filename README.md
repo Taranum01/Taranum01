@@ -371,12 +371,6 @@ Contributions across LLM, RAG, agent and observability projects, including pull 
 
 ---
 
-## Certificates & Resume
-
-[![Resume](https://img.shields.io/badge/Resume-PDF-blue?style=flat-square&logo=adobeacrobatreader)](RESUME_LINK_PENDING)
-
----
-
 ## Beyond Code
 
 <table>
