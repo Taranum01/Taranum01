@@ -8,7 +8,7 @@
 - Previously Software Engineer at Barclays, working on backend systems and reporting automation
 - Earlier: Software Engineering Intern at Seasia Infotech, focused on front-end development
 - Open source across LLM and agent tooling (RAGFlow, Dify and its plugins, and more)
-- Research: LLM reliability, JobMatch, NDN, image processing and biometrics, with NYU, WSU, UCLA and Thapar
+- Research: LLM reliability, Agentic Job Matching, NDN, image processing and biometrics, with NYU, WSU, UCLA and Thapar
 - B.E. in Computer Science, Thapar Institute of Engineering and Technology
 - 1,166 LeetCode problems (352 easy / 623 medium / 191 hard)
 
@@ -57,7 +57,7 @@
 | | Institution | Work and status |
 | :---: | --- | --- |
 | <img src="assets/logos/nyu.png" height="64" alt="nyu" /> | **New York University** (Prof. Dennis Shasha) | **HallucinationNerd:** detecting and verifying LLM hallucinations. Published, MDPI *Information* 17(11), 2026<br />**AnomalyNerd:** open-source tool for anomaly detection in research results tables |
-| <img src="assets/logos/wsu.png" height="64" alt="wsu" /> | **Washington State University** (Dr. Parteek Kumar) | **JobMatch:** auditable, explainable multi-agent system for job-candidate recommendation. SSRN preprint, submitted to Springer *Applied Intelligence* |
+| <img src="assets/logos/wsu.png" height="64" alt="wsu" /> | **Washington State University** (Dr. Parteek Kumar) | **Agentic Job Matching:** auditable, explainable multi-agent system for job-candidate recommendation. SSRN preprint, submitted to Springer *Applied Intelligence* |
 | <img src="assets/logos/ucla.png" height="64" alt="ucla" /> | **UCLA** (Prof. Lixia Zhang) | **Named Data Networking, distributed state vector sync:** contributed to the open-source NDN project |
 | <img src="assets/logos/thapar.png" height="64" alt="thapar" /> | **Thapar Institute** (Dr. Husanbir Singh Pannu) | **Fingerprint Identification Using Zernike Moments:** fingerprint identification with Zernike moments. Published, IEEE ICoICI 2026<br />**Quantum Computing Based Image Denoising:** image denoising with quantum computing. Accepted, OCIT 2026<br />**Urban Change Detection:** feasibility probes for built-up change detection. Under review, preprint, AIDLHCSY 2027<br />**When Is the Expensive Method Worth It?:** content-driven analysis of classical Bayer demosaicing. Under review, preprint, Springer *Signal, Image and Video Processing* |
 
@@ -72,7 +72,7 @@
 | [**HallucinationNerd**](https://www.mdpi.com/2078-2489/17/11/1053): detecting and verifying LLM hallucinations | MDPI Information 17(11), 1053, 2026 | First author, published |
 | [**Fingerprint Identification Using Zernike Moments**](https://doi.org/10.1109/icoici69824.2026.11723590) | ICoICI 2026 (IEEE) | Published |
 | **Quantum Computing Based Image Denoising** ([code](https://github.com/Taranum01/Quantum-Computing-Based-Image-Denoising)) | OCIT 2026 | Accepted |
-| **An Auditable, Calibrated, and Explainable Multi-Agent System for Job-Candidate Recommendation** (JobMatch) | [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540530); submitted to Springer Applied Intelligence | Co-author, preprint |
+| **An Auditable, Calibrated, and Explainable Multi-Agent System for Job-Candidate Recommendation** (Agentic Job Matching) | [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540530); submitted to Springer Applied Intelligence | Co-author, preprint |
 | **Urban Change Detection**: feasibility probes for built-up change detection | [arXiv 2611.24190](https://arxiv.org/abs/2611.24190); AIDLHCSY 2027 | Under review, preprint |
 | **When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing** | [arXiv 2611.20854](https://arxiv.org/abs/2611.20854); Springer Signal, Image and Video Processing | Under review, preprint |
 
