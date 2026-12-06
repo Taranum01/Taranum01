@@ -1,21 +1,6 @@
-<div align="center">
-  <img src="assets/banner.gif" alt="Banner" width="400" />
-</div>
-
-<div align="center">
-  <sub><b>Software Development Engineer @ Amazon</b> · Focus: scalable backend systems, LLM reliability, agents · Hyderabad, India</sub>
-</div>
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=netlify)](https://taranum-portfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/taranum-wasu/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1166%20Solved-orange?style=flat-square&logo=leetcode)](https://leetcode.com/u/taranum_01/)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:taranumwasu121@gmail.com)
-
-</div>
-
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## About Me
 
@@ -27,14 +12,33 @@
 - B.E. in Computer Science, Thapar Institute of Engineering and Technology
 - 1,166 LeetCode problems (352 easy / 623 medium / 191 hard)
 
+</td>
+<td width="50%" valign="middle" align="center">
+
+<div align="center">
+<img src="assets/banner.gif" alt="Banner" width="330" />
+
+<sub><b>Software Development Engineer @ Amazon</b><br />Focus: scalable backend systems, LLM reliability, agents<br />Hyderabad, India</sub>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=netlify&logoColor=white)](https://taranum-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taranum-wasu/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1166%20Solved-blue?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/taranum_01/)
+[![Email](https://img.shields.io/badge/Email-Contact-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:taranumwasu121@gmail.com)
+
+</div>
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## Experience
 
 | | Company | Role | Period |
 | :---: | --- | --- | --- |
-| <img src="assets/logos/amazon.png" height="44" alt="amazon" /> | **Amazon** | Software Development Engineer | May 2025 - Present |
-| <img src="assets/logos/barclays.png" height="44" alt="barclays" /> | **Barclays** | Software Engineer | Jul 2023 - May 2025 |
+| <img src="assets/logos/amazon.png" height="48" alt="amazon" /> | **Amazon** | Software Development Engineer | May 2025 - Present |
+| <img src="assets/logos/barclays.png" height="48" alt="barclays" /> | **Barclays** | Software Engineer | Jul 2023 - May 2025 |
 
 <details>
 <summary><b>Internships</b></summary>
@@ -42,7 +46,7 @@
 
 | | Company | Role | Period |
 | :---: | --- | --- | --- |
-| <img src="assets/logos/seasia.png" height="44" alt="seasia" /> | **Seasia Infotech** | Software Engineering Intern (front-end development) | Feb 2023 - Jun 2023 |
+| <img src="assets/logos/seasia.png" height="48" alt="seasia" /> | **Seasia Infotech** | Software Engineering Intern (front-end development) | Feb 2023 - Jun 2023 |
 
 </details>
 
@@ -52,10 +56,10 @@
 
 | | Institution | Work and status |
 | :---: | --- | --- |
-| <img src="assets/logos/nyu.png" height="44" alt="nyu" /> | **New York University (Prof. Dennis Shasha)** | **HallucinationNerd:** published in MDPI *Information* 17(11), 2026<br />**AnomalyNerd:** open-source tool for anomaly detection in research results tables |
-| <img src="assets/logos/wsu.png" height="44" alt="wsu" /> | **Washington State University (Dr. Parteek Kumar)** | **JobMatch:** SSRN preprint, submitted to Springer *Applied Intelligence* |
-| <img src="assets/logos/ucla.png" height="44" alt="ucla" /> | **UCLA (Prof. Lixia Zhang)** | **Named Data Networking, distributed state vector sync:** contributed to the open-source NDN project |
-| <img src="assets/logos/thapar.png" height="64" alt="thapar" /> | **Thapar Institute (Dr. Husanbir Singh Pannu)** | **Fingerprint Identification Using Zernike Moments:** published, IEEE ICoICI 2026<br />**Quantum Computing Based Image Denoising:** accepted, OCIT 2026<br />**Urban Change Detection:** under review, preprint, AIDLHCSY 2027<br />**When Is the Expensive Method Worth It? (Bayer demosaicing):** under review, preprint, Springer *Signal, Image and Video Processing* |
+| <img src="assets/logos/nyu.png" height="64" alt="nyu" /> | **New York University** (Prof. Dennis Shasha) | **HallucinationNerd:** published in MDPI *Information* 17(11), 2026<br />**AnomalyNerd:** open-source tool for anomaly detection in research results tables |
+| <img src="assets/logos/wsu.png" height="64" alt="wsu" /> | **Washington State University** (Dr. Parteek Kumar) | **JobMatch:** SSRN preprint, submitted to Springer *Applied Intelligence* |
+| <img src="assets/logos/ucla.png" height="64" alt="ucla" /> | **UCLA** (Prof. Lixia Zhang) | **Named Data Networking, distributed state vector sync:** contributed to the open-source NDN project |
+| <img src="assets/logos/thapar.png" height="64" alt="thapar" /> | **Thapar Institute** (Dr. Husanbir Singh Pannu) | **Fingerprint Identification Using Zernike Moments:** published, IEEE ICoICI 2026<br />**Quantum Computing Based Image Denoising:** accepted, OCIT 2026<br />**Urban Change Detection:** under review, preprint, AIDLHCSY 2027<br />**When Is the Expensive Method Worth It? (Bayer demosaicing):** under review, preprint, Springer *Signal, Image and Video Processing* |
 
 </details>
 
@@ -131,7 +135,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Git & GitHub](https://img.shields.io/badge/Git%20&%20GitHub-F05032?style=flat-square&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </td>
 </tr>
@@ -182,7 +186,7 @@ Contributions across LLM, RAG, agent and observability projects, including pull 
 <a href="https://github.com/infiniflow/infinity">
 <img src="https://github.com/infiniflow.png?size=64" height="40" width="40" alt="infiniflow" /><br />
 <sub><b>Infinity</b></sub><br />
-<sub>AI-native database</sub>
+<sub>AI-native DB</sub>
 </a>
 </td>
 <td align="center" width="16%">
@@ -325,27 +329,6 @@ Contributions across LLM, RAG, agent and observability projects, including pull 
 </tr>
 </table>
 
-#### Networking
-
-<table>
-<tr>
-<td align="center" width="16%">
-<a href="https://github.com/named-data/ndnd">
-<img src="https://github.com/named-data.png?size=64" height="40" width="40" alt="named-data" /><br />
-<sub><b>ndnd</b></sub><br />
-<sub>Named Data Networking</sub>
-</a>
-</td>
-<td align="center" width="16%">
-<a href="https://github.com/named-data/StateVectorSync">
-<img src="https://github.com/named-data.png?size=64" height="40" width="40" alt="named-data" /><br />
-<sub><b>StateVectorSync</b></sub><br />
-<sub>NDN sync</sub>
-</a>
-</td>
-</tr>
-</table>
-
 ---
 
 ## Activity
@@ -371,6 +354,12 @@ Contributions across LLM, RAG, agent and observability projects, including pull 
 
 ---
 
+## Certificates & Resume
+
+[![Resume](https://img.shields.io/badge/Resume-PDF-blue?style=flat-square&logo=adobeacrobatreader&logoColor=white)](RESUME_LINK_PENDING)
+
+---
+
 ## Beyond Code
 
 <table>
@@ -379,7 +368,7 @@ Contributions across LLM, RAG, agent and observability projects, including pull 
 
 **Hobbies**
 
-Gym · Following F1 · Travelling
+Gym · F1 · Travelling · Trekking · Reading
 
 </td>
 <td width="50%" valign="top">
