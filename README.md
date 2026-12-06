@@ -56,10 +56,10 @@
 
 | | Institution | Work and status |
 | :---: | --- | --- |
-| <img src="assets/logos/nyu.png" height="64" alt="nyu" /> | **New York University** (Prof. Dennis Shasha) | **HallucinationNerd:** published in MDPI *Information* 17(11), 2026<br />**AnomalyNerd:** open-source tool for anomaly detection in research results tables |
-| <img src="assets/logos/wsu.png" height="64" alt="wsu" /> | **Washington State University** (Dr. Parteek Kumar) | **JobMatch:** SSRN preprint, submitted to Springer *Applied Intelligence* |
+| <img src="assets/logos/nyu.png" height="64" alt="nyu" /> | **New York University** (Prof. Dennis Shasha) | **HallucinationNerd:** detecting and verifying LLM hallucinations. Published, MDPI *Information* 17(11), 2026<br />**AnomalyNerd:** open-source tool for anomaly detection in research results tables |
+| <img src="assets/logos/wsu.png" height="64" alt="wsu" /> | **Washington State University** (Dr. Parteek Kumar) | **JobMatch:** auditable, explainable multi-agent system for job-candidate recommendation. SSRN preprint, submitted to Springer *Applied Intelligence* |
 | <img src="assets/logos/ucla.png" height="64" alt="ucla" /> | **UCLA** (Prof. Lixia Zhang) | **Named Data Networking, distributed state vector sync:** contributed to the open-source NDN project |
-| <img src="assets/logos/thapar.png" height="64" alt="thapar" /> | **Thapar Institute** (Dr. Husanbir Singh Pannu) | **Fingerprint Identification Using Zernike Moments:** published, IEEE ICoICI 2026<br />**Quantum Computing Based Image Denoising:** accepted, OCIT 2026<br />**Urban Change Detection:** under review, preprint, AIDLHCSY 2027<br />**When Is the Expensive Method Worth It? (Bayer demosaicing):** under review, preprint, Springer *Signal, Image and Video Processing* |
+| <img src="assets/logos/thapar.png" height="64" alt="thapar" /> | **Thapar Institute** (Dr. Husanbir Singh Pannu) | **Fingerprint Identification Using Zernike Moments:** fingerprint identification with Zernike moments. Published, IEEE ICoICI 2026<br />**Quantum Computing Based Image Denoising:** image denoising with quantum computing. Accepted, OCIT 2026<br />**Urban Change Detection:** feasibility probes for built-up change detection. Under review, preprint, AIDLHCSY 2027<br />**When Is the Expensive Method Worth It?:** content-driven analysis of classical Bayer demosaicing. Under review, preprint, Springer *Signal, Image and Video Processing* |
 
 </details>
 
