@@ -149,9 +149,9 @@
 
 | Project | What it is |
 | --- | --- |
-| [Lawspective](https://github.com/Taranum01/Lawspective-CAPSTONE) | AI-powered legal consultancy platform that predicts IPC charges from case facts (capstone) |
-| [Emotion-AI](https://github.com/Taranum01/Emotion-AI) | Deep-learning facial keypoint detection and emotion classification |
-| Fuzzy Image Enhancement: [Type-1](https://github.com/Taranum01/Fuzzy-Enhancement-Type-1) and [Type-2](https://github.com/Taranum01/Fuzzy-Enhancement-Type-2) | Fuzzy-logic contrast enhancement (Type-1) and salt-and-pepper denoising (Type-2) for images, GIFs and video |
+| Lawspective | AI-powered legal consultancy platform that predicts IPC charges from case facts (capstone) |
+| Emotion-AI | Deep-learning facial keypoint detection and emotion classification |
+| Fuzzy Image Enhancement: Type-1 and Type-2 | Fuzzy-logic contrast enhancement (Type-1) and salt-and-pepper denoising (Type-2) for images, GIFs and video |
 
 ### Open Source
 
