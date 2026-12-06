@@ -71,7 +71,7 @@
 | --- | --- | --- |
 | [**HallucinationNerd**](https://www.mdpi.com/2078-2489/17/11/1053): detecting and verifying LLM hallucinations | MDPI Information 17(11), 1053, 2026 | First author, published |
 | [**Fingerprint Identification Using Zernike Moments**](https://doi.org/10.1109/icoici69824.2026.11723590) | ICoICI 2026 (IEEE) | Published |
-| **Quantum Computing Based Image Denoising** ([code](https://github.com/Taranum01/Quantum-Computing-Based-Image-Denoising)) | OCIT 2026 | Accepted |
+| **Quantum Computing Based Image Denoising** | OCIT 2026 | Accepted |
 | **An Auditable, Calibrated, and Explainable Multi-Agent System for Job-Candidate Recommendation** (Agentic Job Matching) | [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540530); submitted to Springer Applied Intelligence | Co-author, preprint |
 | **Urban Change Detection**: feasibility probes for built-up change detection | [arXiv 2611.24190](https://arxiv.org/abs/2611.24190); AIDLHCSY 2027 | Under review, preprint |
 | **When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing** | [arXiv 2611.20854](https://arxiv.org/abs/2611.20854); Springer Signal, Image and Video Processing | Under review, preprint |
